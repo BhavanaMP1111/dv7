@@ -1,0 +1,13 @@
+ 7&8 - add column , conditional column , attrition count . Attrition equals to 1 or 0, close and apply. 
+Select the card , click employee count. 
+
+Select pie chart - attrition count and department ,, in visual drag attrition count to values .
+
+Select visualization - select age , gender , employee count.
+
+Matrix 
+Clustered bar chart 
+Donut chart - gender, attrition count, put attrition count to values
+
+Slicer - education, ...
+ Bhavana M P: 8 - drag department too filters ,,,, drag monthly income == advance filtering select put greater than = 10000 . Apply filter
